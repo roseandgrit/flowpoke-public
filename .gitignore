@@ -1,0 +1,50 @@
+?
+?# Xcode
+build/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Xcode Playground
+timeline.xctimeline
+playground.xcworkspace
+
+# App specific
+*.app
+*.ipa
+
+# Secrets (if any)
+.env
+secrets.json
+
+# Xcode user data
+*.xcuserstate
+xcuserdata/
+
+# Google Calendar Credentials
+Flowpokegooglecreds.json
+Flowpoke/default.profraw

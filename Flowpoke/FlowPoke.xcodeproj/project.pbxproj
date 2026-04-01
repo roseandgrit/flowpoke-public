@@ -1,0 +1,820 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F2A1B3C4D5E6F708192A3B4C /* RiveRuntime in Frameworks */ = {isa = PBXBuildFile; productRef = F2A1B3C4D5E6F708192A3B4E /* RiveRuntime */; };
+		F3B4C5D6E7F8091A2B3C4D5F /* RiveMascotAssets in Resources */ = {isa = PBXBuildFile; fileRef = F3B4C5D6E7F8091A2B3C4D5E /* RiveMascotAssets */; };
+		F46335E91C23DE7E26CCD2B7 /* ReminderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB9E0979FD67745CE3E082DA /* ReminderService.swift */; };
+		38411BB3A59295DB67EF6694 /* Reminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1F31B1D87D06EEFD37A5CEC /* Reminder.swift */; };
+		6368A33F2EE7540F00F5D22B /* ActivityMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6368A3332EE7540F00F5D22B /* ActivityMonitor.swift */; };
+		6368A3412EE7540F00F5D22B /* FocusSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6368A32F2EE7540F00F5D22B /* FocusSession.swift */; };
+		6368A3422EE7540F00F5D22B /* FlowpokeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6368A32A2EE7540F00F5D22B /* FlowpokeApp.swift */; };
+		6368A3432EE7540F00F5D22B /* DatabaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6368A3342EE7540F00F5D22B /* DatabaseService.swift */; };
+		6368A3442EE7540F00F5D22B /* Activity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6368A32C2EE7540F00F5D22B /* Activity.swift */; };
+		6368A3452EE7540F00F5D22B /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6368A3292EE7540F00F5D22B /* AppState.swift */; };
+		6368A3462EE7540F00F5D22B /* ChatMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6368A32E2EE7540F00F5D22B /* ChatMessage.swift */; };
+		6368A3472EE7540F00F5D22B /* OpenRouterService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6368A3372EE7540F00F5D22B /* OpenRouterService.swift */; };
+		A1B2C3D4E5F60718293A4B5C /* ClaudeCLIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A4B5D /* ClaudeCLIService.swift */; };
+		6368A3482EE7540F00F5D22B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6368A3282EE7540F00F5D22B /* AppDelegate.swift */; };
+		6368A3492EE7540F00F5D22B /* FloatingWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6368A33B2EE7540F00F5D22B /* FloatingWidgetView.swift */; };
+		6368A34A2EE7540F00F5D22B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6368A33D2EE7540F00F5D22B /* SettingsView.swift */; };
+		6368A34B2EE7540F00F5D22B /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6368A33C2EE7540F00F5D22B /* MenuBarView.swift */; };
+		6368A34C2EE7540F00F5D22B /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6368A3392EE7540F00F5D22B /* Theme.swift */; };
+		6368A34D2EE7540F00F5D22B /* CalendarEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6368A32D2EE7540F00F5D22B /* CalendarEvent.swift */; };
+		6368A34E2EE7540F00F5D22B /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6368A3362EE7540F00F5D22B /* NotificationService.swift */; };
+		6368A34F2EE7540F00F5D22B /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = 6368A3312EE7540F00F5D22B /* AppIcon.icns */; };
+		636D81942EE798F6009A9CFC /* CalendarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 636D81932EE798F6009A9CFC /* CalendarService.swift */; };
+		06393D61F9DB69FF4584FDA3 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 019B1A521E01A4169B0CDD62 /* DashboardView.swift */; };
+		CD7B9D0A2138B8BDFC36C33F /* SimpleMenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADFC46B618EA3F7299AF2904 /* SimpleMenuBarView.swift */; };
+		32E9692790A0BDC1DF2ACF3E /* FlowLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E9DB72522C3547C26FF6F05 /* FlowLayout.swift */; };
+		E84329DE48B48D952D694B31 /* FloatingPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B547C523DF99A15B93DA7ED /* FloatingPanel.swift */; };
+		6C6ABBB9AC786AF67C866547 /* AlertOverlayPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A888E03ACF4B178581BE90B /* AlertOverlayPanel.swift */; };
+		2A3C15687B87C623256FB8F2 /* MascotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74A07804960F9395F6402DA2 /* MascotView.swift */; };
+		37304AB451E19519BC0A0342 /* Mascot.png in Resources */ = {isa = PBXBuildFile; fileRef = 1B91F8578951E3E39601256D /* Mascot.png */; };
+		A1B2C3D401020305E5F6A7B9 /* ObsidianTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D401020304E5F6A7B8 /* ObsidianTask.swift */; };
+		A1B2C3D401020307E5F6A7BB /* ObsidianTaskService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D401020306E5F6A7BA /* ObsidianTaskService.swift */; };
+		B1C2D3E401020308F6G7H8I0 /* LaunchAtLoginService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1C2D3E401020309F6G7H8I1 /* LaunchAtLoginService.swift */; };
+		C1D2E3F401020311A1B2C3D5 /* TodoistTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1D2E3F401020310A1B2C3D4 /* TodoistTask.swift */; };
+		C1D2E3F401020313A1B2C3D7 /* TodoistService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1D2E3F401020312A1B2C3D6 /* TodoistService.swift */; };
+		D1E2F3A401020402B1C2D3E5 /* OrbState.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1E2F3A401020401B1C2D3E4 /* OrbState.swift */; };
+		D1E2F3A401020404B1C2D3E7 /* OrbMascotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1E2F3A401020403B1C2D3E6 /* OrbMascotView.swift */; };
+		D1E2F3A401020406B1C2D3E9 /* OrbSparkleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1E2F3A401020405B1C2D3E8 /* OrbSparkleView.swift */; };
+		D1E2F3A401020408B1C2D3EB /* CrackOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1E2F3A401020407B1C2D3EA /* CrackOverlayView.swift */; };
+		D1E2F3A40102040AB1C2D3ED /* poke-resting.png in Resources */ = {isa = PBXBuildFile; fileRef = D1E2F3A401020409B1C2D3EC /* poke-resting.png */; };
+		D1E2F3A40102040CB1C2D3EF /* poke-lightfocus.png in Resources */ = {isa = PBXBuildFile; fileRef = D1E2F3A40102040BB1C2D3EE /* poke-lightfocus.png */; };
+		D1E2F3A40102040EB1C2D3F1 /* poke-deepflow.png in Resources */ = {isa = PBXBuildFile; fileRef = D1E2F3A40102040DB1C2D3F0 /* poke-deepflow.png */; };
+		D1E2F3A401020410B1C2D3F3 /* poke-disturbed.png in Resources */ = {isa = PBXBuildFile; fileRef = D1E2F3A40102040FB1C2D3F2 /* poke-disturbed.png */; };
+		D1E2F3A401020412B1C2D3F5 /* poke-brokenflow.png in Resources */ = {isa = PBXBuildFile; fileRef = D1E2F3A401020411B1C2D3F4 /* poke-brokenflow.png */; };
+		F1A2B3C401020414D1E2F3A6 /* poke-faceless.png in Resources */ = {isa = PBXBuildFile; fileRef = F1A2B3C401020413D1E2F3A5 /* poke-faceless.png */; };
+		E5B1A201020501F1A2B3C4D5 /* PokeExpression.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5B1A201020501F1A2B3C4D4 /* PokeExpression.swift */; };
+		E5B1A201020503F1A2B3C4D7 /* PokeBodyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5B1A201020503F1A2B3C4D6 /* PokeBodyView.swift */; };
+		E5B1A201020505F1A2B3C4D9 /* PokeFaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5B1A201020505F1A2B3C4D8 /* PokeFaceView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		634D46E32EE73E8E003ED54A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 634D46CD2EE73E8C003ED54A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 634D46D42EE73E8C003ED54A;
+			remoteInfo = FlowPoke;
+		};
+		634D46ED2EE73E8E003ED54A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 634D46CD2EE73E8C003ED54A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 634D46D42EE73E8C003ED54A;
+			remoteInfo = FlowPoke;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		634D46D52EE73E8C003ED54A /* FlowPoke.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FlowPoke.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		634D46E22EE73E8E003ED54A /* FlowPokeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FlowPokeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		634D46EC2EE73E8E003ED54A /* FlowPokeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FlowPokeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB9E0979FD67745CE3E082DA /* ReminderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderService.swift; sourceTree = "<group>"; };
+		F1F31B1D87D06EEFD37A5CEC /* Reminder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reminder.swift; sourceTree = "<group>"; };
+		6368A3282EE7540F00F5D22B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		6368A3292EE7540F00F5D22B /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		6368A32A2EE7540F00F5D22B /* FlowpokeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowpokeApp.swift; sourceTree = "<group>"; };
+		6368A32C2EE7540F00F5D22B /* Activity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Activity.swift; sourceTree = "<group>"; };
+		6368A32D2EE7540F00F5D22B /* CalendarEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarEvent.swift; sourceTree = "<group>"; };
+		6368A32E2EE7540F00F5D22B /* ChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMessage.swift; sourceTree = "<group>"; };
+		6368A32F2EE7540F00F5D22B /* FocusSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusSession.swift; sourceTree = "<group>"; };
+		6368A3312EE7540F00F5D22B /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+		6368A3332EE7540F00F5D22B /* ActivityMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityMonitor.swift; sourceTree = "<group>"; };
+		6368A3342EE7540F00F5D22B /* DatabaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseService.swift; sourceTree = "<group>"; };
+		6368A3362EE7540F00F5D22B /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		6368A3372EE7540F00F5D22B /* OpenRouterService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenRouterService.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A4B5D /* ClaudeCLIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeCLIService.swift; sourceTree = "<group>"; };
+		6368A3392EE7540F00F5D22B /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		6368A33B2EE7540F00F5D22B /* FloatingWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingWidgetView.swift; sourceTree = "<group>"; };
+		6368A33C2EE7540F00F5D22B /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		6368A33D2EE7540F00F5D22B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		636D81932EE798F6009A9CFC /* CalendarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarService.swift; sourceTree = "<group>"; };
+		636D81952EE79A0000F5D22B /* Flowpoke.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Flowpoke.entitlements; sourceTree = "<group>"; };
+		019B1A521E01A4169B0CDD62 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		ADFC46B618EA3F7299AF2904 /* SimpleMenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimpleMenuBarView.swift; sourceTree = "<group>"; };
+		5E9DB72522C3547C26FF6F05 /* FlowLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowLayout.swift; sourceTree = "<group>"; };
+		2B547C523DF99A15B93DA7ED /* FloatingPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingPanel.swift; sourceTree = "<group>"; };
+		5A888E03ACF4B178581BE90B /* AlertOverlayPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertOverlayPanel.swift; sourceTree = "<group>"; };
+		74A07804960F9395F6402DA2 /* MascotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MascotView.swift; sourceTree = "<group>"; };
+		1B91F8578951E3E39601256D /* Mascot.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Mascot.png; sourceTree = "<group>"; };
+		A1B2C3D401020304E5F6A7B8 /* ObsidianTask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObsidianTask.swift; sourceTree = "<group>"; };
+		A1B2C3D401020306E5F6A7BA /* ObsidianTaskService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObsidianTaskService.swift; sourceTree = "<group>"; };
+		B1C2D3E401020309F6G7H8I1 /* LaunchAtLoginService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLoginService.swift; sourceTree = "<group>"; };
+		C1D2E3F401020310A1B2C3D4 /* TodoistTask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoistTask.swift; sourceTree = "<group>"; };
+		C1D2E3F401020312A1B2C3D6 /* TodoistService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoistService.swift; sourceTree = "<group>"; };
+		D1E2F3A401020401B1C2D3E4 /* OrbState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbState.swift; sourceTree = "<group>"; };
+		D1E2F3A401020403B1C2D3E6 /* OrbMascotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbMascotView.swift; sourceTree = "<group>"; };
+		D1E2F3A401020405B1C2D3E8 /* OrbSparkleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbSparkleView.swift; sourceTree = "<group>"; };
+		D1E2F3A401020407B1C2D3EA /* CrackOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrackOverlayView.swift; sourceTree = "<group>"; };
+		D1E2F3A401020409B1C2D3EC /* poke-resting.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "poke-resting.png"; sourceTree = "<group>"; };
+		D1E2F3A40102040BB1C2D3EE /* poke-lightfocus.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "poke-lightfocus.png"; sourceTree = "<group>"; };
+		D1E2F3A40102040DB1C2D3F0 /* poke-deepflow.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "poke-deepflow.png"; sourceTree = "<group>"; };
+		D1E2F3A40102040FB1C2D3F2 /* poke-disturbed.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "poke-disturbed.png"; sourceTree = "<group>"; };
+		D1E2F3A401020411B1C2D3F4 /* poke-brokenflow.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "poke-brokenflow.png"; sourceTree = "<group>"; };
+		F1A2B3C401020413D1E2F3A5 /* poke-faceless.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "poke-faceless.png"; sourceTree = "<group>"; };
+		E5B1A201020501F1A2B3C4D4 /* PokeExpression.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokeExpression.swift; sourceTree = "<group>"; };
+		E5B1A201020503F1A2B3C4D6 /* PokeBodyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokeBodyView.swift; sourceTree = "<group>"; };
+		E5B1A201020505F1A2B3C4D8 /* PokeFaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokeFaceView.swift; sourceTree = "<group>"; };
+		F3B4C5D6E7F8091A2B3C4D5E /* RiveMascotAssets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = RiveMascotAssets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		634D46D22EE73E8C003ED54A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2A1B3C4D5E6F708192A3B4C /* RiveRuntime in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		634D46DF2EE73E8E003ED54A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		634D46E92EE73E8E003ED54A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		634D46CC2EE73E8C003ED54A = {
+			isa = PBXGroup;
+			children = (
+				EA075D4AC12AD08C119FB7F8 /* Infrastructure */,
+				636D81952EE79A0000F5D22B /* Flowpoke.entitlements */,
+				6368A32B2EE7540F00F5D22B /* App */,
+				6368A3302EE7540F00F5D22B /* Models */,
+				6368A3322EE7540F00F5D22B /* Resources */,
+				6368A3382EE7540F00F5D22B /* Services */,
+				6368A33A2EE7540F00F5D22B /* Themes */,
+				6368A33E2EE7540F00F5D22B /* Views */,
+				634D46D62EE73E8C003ED54A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		634D46D62EE73E8C003ED54A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				634D46D52EE73E8C003ED54A /* FlowPoke.app */,
+				634D46E22EE73E8E003ED54A /* FlowPokeTests.xctest */,
+				634D46EC2EE73E8E003ED54A /* FlowPokeUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6368A32B2EE7540F00F5D22B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				6368A3282EE7540F00F5D22B /* AppDelegate.swift */,
+				6368A3292EE7540F00F5D22B /* AppState.swift */,
+				6368A32A2EE7540F00F5D22B /* FlowpokeApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		6368A3302EE7540F00F5D22B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F1F31B1D87D06EEFD37A5CEC /* Reminder.swift */,
+				6368A32C2EE7540F00F5D22B /* Activity.swift */,
+				6368A32D2EE7540F00F5D22B /* CalendarEvent.swift */,
+				6368A32E2EE7540F00F5D22B /* ChatMessage.swift */,
+				6368A32F2EE7540F00F5D22B /* FocusSession.swift */,
+				A1B2C3D401020304E5F6A7B8 /* ObsidianTask.swift */,
+				C1D2E3F401020310A1B2C3D4 /* TodoistTask.swift */,
+				D1E2F3A401020401B1C2D3E4 /* OrbState.swift */,
+				E5B1A201020501F1A2B3C4D4 /* PokeExpression.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6368A3322EE7540F00F5D22B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F3B4C5D6E7F8091A2B3C4D5E /* RiveMascotAssets */,
+				1B91F8578951E3E39601256D /* Mascot.png */,
+				6368A3312EE7540F00F5D22B /* AppIcon.icns */,
+				D1E2F3A401020409B1C2D3EC /* poke-resting.png */,
+				D1E2F3A40102040BB1C2D3EE /* poke-lightfocus.png */,
+				D1E2F3A40102040DB1C2D3F0 /* poke-deepflow.png */,
+				D1E2F3A40102040FB1C2D3F2 /* poke-disturbed.png */,
+				D1E2F3A401020411B1C2D3F4 /* poke-brokenflow.png */,
+				F1A2B3C401020413D1E2F3A5 /* poke-faceless.png */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		6368A3382EE7540F00F5D22B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AB9E0979FD67745CE3E082DA /* ReminderService.swift */,
+				A1B2C3D4E5F60718293A4B5D /* ClaudeCLIService.swift */,
+				636D81932EE798F6009A9CFC /* CalendarService.swift */,
+				6368A3332EE7540F00F5D22B /* ActivityMonitor.swift */,
+				6368A3342EE7540F00F5D22B /* DatabaseService.swift */,
+				B1C2D3E401020309F6G7H8I1 /* LaunchAtLoginService.swift */,
+				6368A3362EE7540F00F5D22B /* NotificationService.swift */,
+				A1B2C3D401020306E5F6A7BA /* ObsidianTaskService.swift */,
+				6368A3372EE7540F00F5D22B /* OpenRouterService.swift */,
+				C1D2E3F401020312A1B2C3D6 /* TodoistService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		6368A33A2EE7540F00F5D22B /* Themes */ = {
+			isa = PBXGroup;
+			children = (
+				6368A3392EE7540F00F5D22B /* Theme.swift */,
+			);
+			path = Themes;
+			sourceTree = "<group>";
+		};
+		6368A33E2EE7540F00F5D22B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				74A07804960F9395F6402DA2 /* MascotView.swift */,
+				019B1A521E01A4169B0CDD62 /* DashboardView.swift */,
+				ADFC46B618EA3F7299AF2904 /* SimpleMenuBarView.swift */,
+				5E9DB72522C3547C26FF6F05 /* FlowLayout.swift */,
+				6368A33B2EE7540F00F5D22B /* FloatingWidgetView.swift */,
+				6368A33C2EE7540F00F5D22B /* MenuBarView.swift */,
+				6368A33D2EE7540F00F5D22B /* SettingsView.swift */,
+				D1E2F3A401020403B1C2D3E6 /* OrbMascotView.swift */,
+				D1E2F3A401020405B1C2D3E8 /* OrbSparkleView.swift */,
+				D1E2F3A401020407B1C2D3EA /* CrackOverlayView.swift */,
+				E5B1A201020503F1A2B3C4D6 /* PokeBodyView.swift */,
+				E5B1A201020505F1A2B3C4D8 /* PokeFaceView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		EA075D4AC12AD08C119FB7F8 /* Infrastructure */ = {
+			isa = PBXGroup;
+			children = (
+				2B547C523DF99A15B93DA7ED /* FloatingPanel.swift */,
+				5A888E03ACF4B178581BE90B /* AlertOverlayPanel.swift */,
+			);
+			path = Infrastructure;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		634D46D42EE73E8C003ED54A /* FlowPoke */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 634D46F62EE73E8E003ED54A /* Build configuration list for PBXNativeTarget "FlowPoke" */;
+			buildPhases = (
+				634D46D12EE73E8C003ED54A /* Sources */,
+				634D46D22EE73E8C003ED54A /* Frameworks */,
+				634D46D32EE73E8C003ED54A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FlowPoke;
+			packageProductDependencies = (
+				F2A1B3C4D5E6F708192A3B4E /* RiveRuntime */,
+			);
+			productName = FlowPoke;
+			productReference = 634D46D52EE73E8C003ED54A /* FlowPoke.app */;
+			productType = "com.apple.product-type.application";
+		};
+		634D46E12EE73E8E003ED54A /* FlowPokeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 634D46F92EE73E8E003ED54A /* Build configuration list for PBXNativeTarget "FlowPokeTests" */;
+			buildPhases = (
+				634D46DE2EE73E8E003ED54A /* Sources */,
+				634D46DF2EE73E8E003ED54A /* Frameworks */,
+				634D46E02EE73E8E003ED54A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				634D46E42EE73E8E003ED54A /* PBXTargetDependency */,
+			);
+			name = FlowPokeTests;
+			packageProductDependencies = (
+			);
+			productName = FlowPokeTests;
+			productReference = 634D46E22EE73E8E003ED54A /* FlowPokeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		634D46EB2EE73E8E003ED54A /* FlowPokeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 634D46FC2EE73E8E003ED54A /* Build configuration list for PBXNativeTarget "FlowPokeUITests" */;
+			buildPhases = (
+				634D46E82EE73E8E003ED54A /* Sources */,
+				634D46E92EE73E8E003ED54A /* Frameworks */,
+				634D46EA2EE73E8E003ED54A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				634D46EE2EE73E8E003ED54A /* PBXTargetDependency */,
+			);
+			name = FlowPokeUITests;
+			packageProductDependencies = (
+			);
+			productName = FlowPokeUITests;
+			productReference = 634D46EC2EE73E8E003ED54A /* FlowPokeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		634D46CD2EE73E8C003ED54A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2610;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					634D46D42EE73E8C003ED54A = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					634D46E12EE73E8E003ED54A = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = 634D46D42EE73E8C003ED54A;
+					};
+					634D46EB2EE73E8E003ED54A = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = 634D46D42EE73E8C003ED54A;
+					};
+				};
+			};
+			buildConfigurationList = 634D46D02EE73E8C003ED54A /* Build configuration list for PBXProject "FlowPoke" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 634D46CC2EE73E8C003ED54A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 634D46D62EE73E8C003ED54A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			packageReferences = (
+				F2A1B3C4D5E6F708192A3B4D /* XCRemoteSwiftPackageReference "https://github.com/rive-app/rive-ios" */,
+			);
+			targets = (
+				634D46D42EE73E8C003ED54A /* FlowPoke */,
+				634D46E12EE73E8E003ED54A /* FlowPokeTests */,
+				634D46EB2EE73E8E003ED54A /* FlowPokeUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		634D46D32EE73E8C003ED54A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6368A34F2EE7540F00F5D22B /* AppIcon.icns in Resources */,
+				37304AB451E19519BC0A0342 /* Mascot.png in Resources */,
+				F3B4C5D6E7F8091A2B3C4D5F /* RiveMascotAssets in Resources */,
+				D1E2F3A40102040AB1C2D3ED /* poke-resting.png in Resources */,
+				D1E2F3A40102040CB1C2D3EF /* poke-lightfocus.png in Resources */,
+				D1E2F3A40102040EB1C2D3F1 /* poke-deepflow.png in Resources */,
+				D1E2F3A401020410B1C2D3F3 /* poke-disturbed.png in Resources */,
+				D1E2F3A401020412B1C2D3F5 /* poke-brokenflow.png in Resources */,
+				F1A2B3C401020414D1E2F3A6 /* poke-faceless.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		634D46E02EE73E8E003ED54A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		634D46EA2EE73E8E003ED54A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		634D46D12EE73E8C003ED54A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2A3C15687B87C623256FB8F2 /* MascotView.swift in Sources */,
+				06393D61F9DB69FF4584FDA3 /* DashboardView.swift in Sources */,
+				CD7B9D0A2138B8BDFC36C33F /* SimpleMenuBarView.swift in Sources */,
+				32E9692790A0BDC1DF2ACF3E /* FlowLayout.swift in Sources */,
+				E84329DE48B48D952D694B31 /* FloatingPanel.swift in Sources */,
+				6C6ABBB9AC786AF67C866547 /* AlertOverlayPanel.swift in Sources */,
+				6368A33F2EE7540F00F5D22B /* ActivityMonitor.swift in Sources */,
+				6368A3412EE7540F00F5D22B /* FocusSession.swift in Sources */,
+				6368A3422EE7540F00F5D22B /* FlowpokeApp.swift in Sources */,
+				6368A3432EE7540F00F5D22B /* DatabaseService.swift in Sources */,
+				6368A3442EE7540F00F5D22B /* Activity.swift in Sources */,
+				6368A3452EE7540F00F5D22B /* AppState.swift in Sources */,
+				6368A3462EE7540F00F5D22B /* ChatMessage.swift in Sources */,
+				6368A3472EE7540F00F5D22B /* OpenRouterService.swift in Sources */,
+				A1B2C3D4E5F60718293A4B5C /* ClaudeCLIService.swift in Sources */,
+				6368A3482EE7540F00F5D22B /* AppDelegate.swift in Sources */,
+				6368A3492EE7540F00F5D22B /* FloatingWidgetView.swift in Sources */,
+				6368A34A2EE7540F00F5D22B /* SettingsView.swift in Sources */,
+				636D81942EE798F6009A9CFC /* CalendarService.swift in Sources */,
+				6368A34B2EE7540F00F5D22B /* MenuBarView.swift in Sources */,
+				6368A34C2EE7540F00F5D22B /* Theme.swift in Sources */,
+				6368A34D2EE7540F00F5D22B /* CalendarEvent.swift in Sources */,
+				6368A34E2EE7540F00F5D22B /* NotificationService.swift in Sources */,
+				A1B2C3D401020305E5F6A7B9 /* ObsidianTask.swift in Sources */,
+				A1B2C3D401020307E5F6A7BB /* ObsidianTaskService.swift in Sources */,
+				B1C2D3E401020308F6G7H8I0 /* LaunchAtLoginService.swift in Sources */,
+				C1D2E3F401020311A1B2C3D5 /* TodoistTask.swift in Sources */,
+				C1D2E3F401020313A1B2C3D7 /* TodoistService.swift in Sources */,
+				38411BB3A59295DB67EF6694 /* Reminder.swift in Sources */,
+				F46335E91C23DE7E26CCD2B7 /* ReminderService.swift in Sources */,
+				D1E2F3A401020402B1C2D3E5 /* OrbState.swift in Sources */,
+				D1E2F3A401020404B1C2D3E7 /* OrbMascotView.swift in Sources */,
+				D1E2F3A401020406B1C2D3E9 /* OrbSparkleView.swift in Sources */,
+				D1E2F3A401020408B1C2D3EB /* CrackOverlayView.swift in Sources */,
+				E5B1A201020501F1A2B3C4D5 /* PokeExpression.swift in Sources */,
+				E5B1A201020503F1A2B3C4D7 /* PokeBodyView.swift in Sources */,
+				E5B1A201020505F1A2B3C4D9 /* PokeFaceView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		634D46DE2EE73E8E003ED54A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		634D46E82EE73E8E003ED54A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		634D46E42EE73E8E003ED54A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 634D46D42EE73E8C003ED54A /* FlowPoke */;
+			targetProxy = 634D46E32EE73E8E003ED54A /* PBXContainerItemProxy */;
+		};
+		634D46EE2EE73E8E003ED54A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 634D46D42EE73E8C003ED54A /* FlowPoke */;
+			targetProxy = 634D46ED2EE73E8E003ED54A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F2A1B3C4D5E6F708192A3B4D /* XCRemoteSwiftPackageReference "https://github.com/rive-app/rive-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/rive-app/rive-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.13.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCBuildConfiguration section */
+		634D46F42EE73E8E003ED54A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		634D46F52EE73E8E003ED54A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		634D46F72EE73E8E003ED54A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Flowpoke.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.flowpoke.FlowPoke;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		634D46F82EE73E8E003ED54A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Flowpoke.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.flowpoke.FlowPoke;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		634D46FA2EE73E8E003ED54A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.flowpoke.FlowPokeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FlowPoke.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FlowPoke";
+			};
+			name = Debug;
+		};
+		634D46FB2EE73E8E003ED54A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.flowpoke.FlowPokeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FlowPoke.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FlowPoke";
+			};
+			name = Release;
+		};
+		634D46FD2EE73E8E003ED54A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.flowpoke.FlowPokeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = FlowPoke;
+			};
+			name = Debug;
+		};
+		634D46FE2EE73E8E003ED54A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.flowpoke.FlowPokeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = FlowPoke;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		634D46D02EE73E8C003ED54A /* Build configuration list for PBXProject "FlowPoke" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				634D46F42EE73E8E003ED54A /* Debug */,
+				634D46F52EE73E8E003ED54A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		634D46F62EE73E8E003ED54A /* Build configuration list for PBXNativeTarget "FlowPoke" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				634D46F72EE73E8E003ED54A /* Debug */,
+				634D46F82EE73E8E003ED54A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		634D46F92EE73E8E003ED54A /* Build configuration list for PBXNativeTarget "FlowPokeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				634D46FA2EE73E8E003ED54A /* Debug */,
+				634D46FB2EE73E8E003ED54A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		634D46FC2EE73E8E003ED54A /* Build configuration list for PBXNativeTarget "FlowPokeUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				634D46FD2EE73E8E003ED54A /* Debug */,
+				634D46FE2EE73E8E003ED54A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F2A1B3C4D5E6F708192A3B4E /* RiveRuntime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F2A1B3C4D5E6F708192A3B4D /* XCRemoteSwiftPackageReference "https://github.com/rive-app/rive-ios" */;
+			productName = RiveRuntime;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 634D46CD2EE73E8C003ED54A /* Project object */;
+}

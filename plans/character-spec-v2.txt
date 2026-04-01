@@ -1,0 +1,29 @@
+Help me design a cute little character to represent my app FlowPoke - the app that pokes you back to focus to make sure you don’t break flow on macOS. It keeps track of your todos and you can chat with it to ask about your day and what you’ve been up to. It also hangs out on you desktop and encourages you when you are in focus mode and alerts you when you’re on an app you shouldn’t be on 
+I love the idea of it tapping on the monitor like it’s looking out at me lol 
+
+This is what I struggle with. This app was just for me but I could see it widely used - this is a busy lane. 
+
+I just like the idea of something that has a little of all of it lol. I don’t want it to be a real world thing. So an imaginary mystical cute lil bb creature. And maybe blob energy but always cute. 
+I think more floating cloud or celestial than ocean vibes but maybe both work 
+Looove the aura bubble 
+But yeah I guess let’s try glowy and ethereal first 
+Start with the full spec 
+1
+I want you to generate the character image 
+I like this. Feels a little like other things but that’s ok. 
+let's do style tuning 
+i was going to lean back to cosmic minimal but keep it warm/ cute 
+i mean i don't want to change the entire vibe that we had established - i liked all the characteristics we gave it before, i'm mostly talking about the look of it at this point... just to be clear about that. please provide the design sheet here and in md format 
+yes please
+this is...exactly what you generated last time 
+dang. i don't know.  let's try the solid light crystal. 
+OR make both versions for comparison 
+again these are almost identical to the original + each other
+yeah you need to re-write the entire prompt for this from scratch and carefully select your description words. i would think crystal orb or soft light core 
+ummm this is the same thing with a different colored hue 
+yes
+okay you're fired lmao 
+yeah but why don't you do it the right way then
+SAME THING
+why don't you tell it to forget everything it knows first 
+ok fine. i'm going to go use nano banana, give me the correct prompt for it 
